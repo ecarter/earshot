@@ -87,3 +87,7 @@ The release binary is under 1 MB and needs only glibc.
   Restarting meshtasticd fixes the daemon.
 - The Meshtastic protobuf messages are a hand-written subset (`src/proto.rs`) with
   tags from `meshtastic/protobufs`. prost skips every field not declared there.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
